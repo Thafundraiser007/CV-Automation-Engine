@@ -1,0 +1,55 @@
+projects:
+  - title: "ShikaNet – Python Network Automation Platform"
+    repo_display: "ShikaNet-Python-Network-Automation-Platform"
+    repo: "https://github.com/Thafundraiser007/ShikaNet-Python-Network-Automation-Platform"
+    enabled: true
+    bullets:
+      - "Developed a Python-based multi-vendor network automation platform with a modern ttkbootstrap GUI."
+      - "Automated SSH device management with Netmiko, including command execution, configuration retrieval, backups, logs, and reporting."
+      - "Implemented secure credential handling, email/report export, multithreading, and standalone Windows application packaging."
+
+  - title: "Enterprise Active Directory & GPO Automation (PowerShell)"
+    repo_display: "Enterprise-AD-GPO-Automation"
+    repo: "https://github.com/Thafundraiser007/Enterprise-AD-GPO-Automation"
+    enabled: true
+    bullets:
+      - "Built CSV-driven PowerShell automation for Active Directory user provisioning, unique username generation, and duplicate Employee ID protection."
+      - "Automated OU-aware deployment, departmental security groups, GPO creation/linking, SMB shares, NTFS permissions, and H: home drives."
+      - "Implemented strong temporary password generation, first-logon password change, -WhatIf safety testing, logging, and deployment reporting."
+      - "Verified provisioned domain accounts from a Windows 10 client."
+
+  - title: "Port Moresby Power Outage Tracker"
+    repo_display: "Power-Outage-Tracker"
+    repo: "https://github.com/Thafundraiser007/Power-Outage-Tracker"
+    enabled: true
+    bullets:
+      - "Built a Flask and SQLite outage-monitoring application with an interactive MapLibre map and suburb-based status tracking."
+      - "Integrated automated data collection with Playwright, APScheduler background updates, user reporting, notifications, weather data, and analytics."
+      - "Deployed a live web application to demonstrate practical infrastructure monitoring and automation concepts."
+
+  - title: "EXE-to-MSI GPO Deployment"
+    repo_display: "EXE-to-MSI-GPO-Deployment"
+    repo: "https://github.com/Thafundraiser007/EXE-to-MSI-GPO-Deployment"
+    enabled: true
+    bullets:
+      - "Deployed vendor-provided MSI software centrally through Active Directory Group Policy to a domain-joined Windows 10 client."
+      - "Repackaged a vendor EXE installer into MSI format with Advanced Installer and added it to the same GPO deployment workflow."
+      - "Verified automatic application installation after Group Policy processing and client restart."
+
+  - title: "Enterprise VLAN Segmentation & VoIP Network Design Lab (Cisco Packet Tracer)"
+    repo_display: "Enterprise-VLAN-Segmentation-VoIP-Network-Design-Lab-Cisco-Packet-Tracer-"
+    repo: "https://github.com/Thafundraiser007/Enterprise-VLAN-Segmentation-VoIP-Network-Design-Lab-Cisco-Packet-Tracer-"
+    enabled: true
+    bullets:
+      - "Designed an enterprise-style LAN with separate data, voice, and server VLANs using 802.1Q trunking and inter-VLAN routing."
+      - "Configured DHCP and Cisco Call Manager Express (CME) to support IP telephony and automated addressing."
+      - "Demonstrates converged voice/data networking, VLAN architecture, and enterprise LAN design."
+
+  - title: "Enterprise Multi-Site BGP WAN Design (Cisco Packet Tracer)"
+    repo_display: "Enterprise-Multi-Site-BGP-WAN-Design"
+    repo: "https://github.com/Thafundraiser007/Enterprise-Multi-Site-BGP-WAN-Design"
+    enabled: true
+    bullets:
+      - "Designed a four-site enterprise WAN connected through an ISP using eBGP across multiple autonomous systems."
+      - "Implemented /30 WAN links, /24 branch LANs, and DHCP services for structured addressing and site connectivity."
+      - "Verified BGP neighbor adjacency, learned routes, routing tables, and end-to-end connectivity."

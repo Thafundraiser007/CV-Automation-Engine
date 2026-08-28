@@ -1,0 +1,34 @@
+master_cv: master_cv.docx
+output_docx: output/JAMILL-NAIPAO-CV.docx
+output_pdf: output/JAMILL-NAIPAO-CV.pdf
+
+sections:
+  projects:
+    heading: "PROJECTS & TECHNICAL LABS (GitHub)"
+    next_heading: "PROJECTS IN PROGRESS"
+    enabled: true
+    max_items: 6
+
+  projects_in_progress:
+    heading: "PROJECTS IN PROGRESS"
+    next_heading: "EDUCATION & QUALIFICATIONS"
+    enabled: true
+
+  certifications:
+    heading: "CERTIFICATIONS"
+    next_heading: "PROFESSIONAL DEVELOPMENT"
+    enabled: true
+
+  professional_development:
+    heading: "PROFESSIONAL DEVELOPMENT"
+    next_heading: "HOBBIES"
+    enabled: true
+
+  technical_skills:
+    heading: "TECHNICAL SKILLS"
+    next_heading: "REFERENCES"
+    enabled: true
+
+pdf:
+  generate: true
+  libreoffice_command: libreoffice
